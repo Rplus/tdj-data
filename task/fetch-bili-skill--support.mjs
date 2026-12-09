@@ -390,7 +390,7 @@ support_skills['lingqu'] = {
 		'type': '治療',
 		'cd': '3',
 		'shoot': '3格',
-		'range': '3格',
+		'range': '單體',
 		'descs': [
 			{
 				'star': '4',
