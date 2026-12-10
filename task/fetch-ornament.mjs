@@ -70,6 +70,46 @@ const ornaments = ornaments_reordered.map((item) => {
 });
 
 const ornaments_overrides = [
+	// {
+	// 	name: '',
+	// 	// icon: '',
+	// 	img: '',
+	// 	position: '',
+	// 	job: '',
+	// 	type: '',
+	// 	rarity: 'SSR',
+	// 	desc: ''
+	// },
+	{
+		name: '龍首帶鉤',
+		// icon: '',
+		img: 'https://cdn.imgchest.com/files/5e7957f656ce.png',
+		position: '3',
+		job: '11111111',
+		type: '000101',
+		rarity: 'SSR',
+		desc: '法防+7%，氣血+7%，受到傷害後獲得「極意II」狀態，持續1回合。'
+	},
+	{
+		name: '獸面吞頭鎧',
+		// icon: '',
+		img: 'https://cdn.imgchest.com/files/d5eca7b399e6.png',
+		position: '2',
+		job: '11111111',
+		type: '010001',
+		rarity: 'SSR',
+		desc: '物防+5%，氣血+5%，主動攻擊「對戰中」免傷提高15%，且本次攻擊免疫「固定傷害」。'
+	},
+	{
+		name: '唐猊護膊',
+		// icon: '',
+		img: 'https://cdn.imgchest.com/files/df5e5ca9613f.png',
+		position: '4',
+		job: ['俠客', '', '鐵衛', '', '', '', '鬥將', '破軍'].map(i => +Boolean(i)).join(''),
+		type: '111101',
+		rarity: 'SSR',
+		desc: '全屬性+5%，主動攻擊「對戰前」每移動1格，傷害、暴擊率提高3%（最高18%）；若移動距離不少於3格，暴擊傷害額外提高8%，且「對戰後」獲得再移動（2格）（同類效果無法疊加）。'
+	},
 	{
 		name: '垂羽決雲',
 		// icon: 'Equip_wuxingsharong',
