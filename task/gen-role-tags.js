@@ -9,7 +9,7 @@ const roles_details = read_json_file('./_mid/roles_details.raw.json');
 const roles = read_json_file('./_pre/roles.src.json');
 const role_other_skills = read_json_file('./_pre/role_other_skills.src.json');
 
-const roles_has_adv_skill = Object.keys(role_other_skills).filter(i => role_other_skills[i]?.adv_skills.length);
+const roles_has_adv_skill = Object.keys(role_other_skills).filter(i => role_other_skills[i]?.adv_skills?.length);
 const roles_has_support_skill = Object.keys(role_other_skills).filter(i => role_other_skills[i]?.support_skill);
 
 // const kwd = '免除死亡';
@@ -76,7 +76,10 @@ let tags = [
 	},
 	{
 		tag: '再行動',
-		data: query_kwd('再行動'),
+		data: [
+			...query_kwd('再行動'),
+			['', '呂布'],
+		],
 	},
 	{
 		tag: '剋制再行動',
@@ -102,6 +105,7 @@ let tags = [
 			['', '琴色'],
 			['', '暗曜陽寰'],
 			['', '李輕素'],
+			['', '呂布'],
 		],
 	},
 	{
@@ -111,6 +115,7 @@ let tags = [
 			['', '妖佑宇韶容'],
 			['', '蘇妲己'],
 			['', '雪芝'],
+			['', '曹操'],
 		],
 	},
 	{
@@ -132,6 +137,7 @@ let tags = [
 			['', '妖佑宇韶容'],
 			['', '明光劍聖'],
 			['', '狩心曹沁'],
+			['', '呂布'],
 		],
 	},
 	{
@@ -200,6 +206,15 @@ let tags = [
 			['', '瑤姬'],
 			['', '雙雙'],
 			['', '明光劍聖'],
+			['', '曹操'],
+		],
+	},
+	{
+		tag: '剋制挪移友方',
+		data: [
+			['', '西莉亞'],
+			['', '桑然'],
+			['', '曹操'],
 		],
 	},
 	{
@@ -255,6 +270,7 @@ let tags = [
 			['', '明光劍聖'],
 			['', '連環'],
 			['', '狩心曹沁'],
+			['', '曹操'],
 		],
 	},
 	{
@@ -311,6 +327,8 @@ let tags = [
 			['', '朱浩'],
 			['', '劍魂·天尊'],
 			['', '連環'],
+			['', '魔宿霍雍'],
+			['', '呂布'],
 		],
 	},
 	{
