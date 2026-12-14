@@ -167,6 +167,9 @@ const op_roles = fetched_details
 			if (ooop.prop === 'God') {
 				ooop.prop = '神';
 			}
+			if (ooop.prop === 'Demon') {
+				ooop.prop = '魔';
+			}
 
 			if (ooop.pinyin === 'guanyu') {
 				ooop.rarity = 'SSR';
@@ -232,6 +235,7 @@ const strategy_overrides = {
 	'六韜信戰陣': { type: 'replace', data: [ 'fire/ice/electricity', 'fire/ice/electricity', ], },
 	'聆音濟慈陣': { type: 'replace', data: [ 'fire/ice/electricity', 'fire/ice/electricity', ], },
 	'皓濯如霜陣': { type: 'push', data: [ 'rider', ], },
+	'虓虎飛將陣': { type: 'push', data: [ 'light/shadow/dusk', 'light/shadow/dusk', ], },
 	// '驅雷魔魄陣': [ 'dusk' ],
 	// '狐靈神氛陣': [ 'dusk' ],
 	// '暗月鬥靈陣': [ 'melee' ],
