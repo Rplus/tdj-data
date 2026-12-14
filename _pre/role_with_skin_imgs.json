@@ -1,4 +1,14 @@
 {
+  "caocao": {
+    "name": "曹操",
+    "pinyin": "caocao",
+    "skins": {}
+  },
+  "lvbu": {
+    "name": "吕布",
+    "pinyin": "lvbu",
+    "skins": {}
+  },
   "shouxincaoqin": {
     "name": "狩心曹沁",
     "pinyin": "shouxincaoqin",

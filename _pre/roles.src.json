@@ -1,5 +1,59 @@
 [
   {
+    "name": "曹操",
+    "rarity": "SSR",
+    "prop": "暗",
+    "hero_icon": "Hero2036_HeadIcon_Basic",
+    "career": "鐵衛",
+    "pinyin": "caocao",
+    "pic": "Hero2036_img",
+    "position": "近攻",
+    "range": "1",
+    "speed": "3",
+    "path": "%E6%9B%B9%E6%93%8D",
+    "status": {
+      "hp": 255,
+      "atk_mag": 13,
+      "atk_phy": 90,
+      "def_mag": 37,
+      "def_phy": 35,
+      "crit": 14
+    },
+    "strategy": "魏武定鼎陣",
+    "skins": {},
+    "tags": [
+      "免死",
+      "陣眼"
+    ]
+  },
+  {
+    "name": "呂布",
+    "rarity": "SSR",
+    "prop": "Demon",
+    "hero_icon": "Hero2034_HeadIcon_Basic",
+    "career": "破軍",
+    "pinyin": "lvbu",
+    "pic": "Hero2034_img",
+    "position": "近攻",
+    "range": "1",
+    "speed": "3",
+    "path": "%E5%90%95%E5%B8%83",
+    "status": {
+      "hp": 208,
+      "atk_mag": 13,
+      "atk_phy": 107,
+      "def_mag": 25,
+      "def_phy": 39,
+      "crit": 24
+    },
+    "strategy": "虓虎飛將陣",
+    "skins": {},
+    "tags": [
+      "免死",
+      "陣眼"
+    ]
+  },
+  {
     "name": "狩心曹沁",
     "rarity": "SSR",
     "prop": "暗",
